@@ -1,1 +1,97 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#07111F" />
+  <meta name="description" content="RADIOSOTYPE — Engineering Tomorrow's Energy. Science, technology, research and invention platform by MAT KAI STUDIOS." />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>RADIOSOTYPE | Engineering Tomorrow's Energy</title>
+  
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sidebar Overlay (mobile) -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <img src="logo-icon.svg" alt="RADIOSOTYPE" class="sidebar-logo" />
+        <div class="sidebar-brand">
+          <strong>RADIOSOTYPE</strong>
+          <span>MAT KAI STUDIOS</span>
+        </div>
+      </div>
+      
+      <nav class="sidebar-nav">
+        <div class="nav-section-label">Platform</div>
+        <button class="nav-item active" data-view="home">
+          <i class="fa-solid fa-house"></i> Home
+        </button>
+        <button class="nav-item" data-view="lab">
+          <i class="fa-solid fa-flask"></i> Invention Lab
+        </button>
+        <button class="nav-item" data-view="academy">
+          <i class="fa-solid fa-book-open"></i> Science Academy
+        </button>
+        <button class="nav-item" data-view="energy">
+          <i class="fa-solid fa-bolt"></i> Energy Intelligence
+        </button>
+        <button class="nav-item" data-view="hub">
+          <i class="fa-solid fa-satellite-dish"></i> Technology Hub
+        </button>
+        
+        <div class="nav-section-label">System</div>
+        <button class="nav-item" data-view="admin">
+          <i class="fa-solid fa-shield-halved"></i> Administration
+        </button>
+      </nav>
+      
+      <div class="sidebar-footer">
+        RADIOSOTYPE v1.0<br>
+        © MAT KAI STUDIOS
+      </div>
+    </aside>
+    
+    <!-- Main -->
+    <div class="main-content">
+      <header class="top-header">
+        <div class="header-left">
+          <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+          <h1 class="page-title" id="pageTitle">Home</h1>
+        </div>
+        <div class="header-actions">
+          <button class="icon-btn" id="installBtn" title="Install App" style="display:none;">
+            <i class="fa-solid fa-download"></i>
+          </button>
+          <button class="icon-btn" id="notifBtn" title="Notifications">
+            <i class="fa-solid fa-bell"></i>
+          </button>
+        </div>
+      </header>
+      
+      <main class="content-area" id="contentArea">
+        
+        <!-- ==================== HOME VIEW ==================== -->
+        <section class="view active" id="view-home">
+          <div class="hero">
+            <div class="hero-content">
+              <div class="flex gap-1 mb-1" style="align-items:center;">
+                <img src="logo-icon.svg" alt="" width="36" height="36" />
+                <span class="badge badge-cyan">Platform Online</span>
+              </div>
+              <h1>Welcome to RADIOSOTYPE</h1>
+              <p>A premium science, energy and innovation platform combining invention development, scientific learning, energy intellige
+... 
